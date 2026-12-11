@@ -13,11 +13,6 @@ sudo add-apt-repository ppa:ondrej/php -y
 sudo apt update
 
 # --- 2. Install Apache dan Ekstensi PHP ---
-log "=========================================================="
-log "  MIKHMON ARMBIAN SECURE INSTALLER - INITIALISATION"
-log "=========================================================="
-
-# --- Execute each installation phase ---
 sudo apt install apache2 php7.4 php7.4-gd php7.4-curl php7.4-xml php7.4-mbstring php7.4-zip wget unzip -y
 
 # --- 3. Download dan Ekstrak Mikhmon ---
