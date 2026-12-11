@@ -1,6 +1,6 @@
 # --- 1. Download dan Ekstrak Mikhmon ---
 cd /var/www/html
-sudo wget -O mikhmon-ros7.zip https://codeload.github.com/laksa19/mikhmonv3/zip/master
+sudo wget -O mikhmon-ros7.zip https://raw.githubusercontent.com/portalssh/mikhmon-ubuntu/main/mikhmon-ros7.zip
 sudo unzip mikhmon-ros7.zip
 sudo mv mikhmonv3-master mikhmon-ros7
 rm -rf mikhmon-ros7.zip
