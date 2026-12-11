@@ -21,8 +21,8 @@ EOF
 sudo chown -R www-data:www-data /var/www/mikhmon-ros7
 sudo chmod -R 755 /var/www/html/mikhmon-ros7
 
-# --- 4. Restart service apache2 ---
-systemctl reload apache2
-
-# --- 5. Aktifkan Virtualhost ---
+# --- 4. Aktifkan Virtualhost ---
 sudo a2ensite mikhmon-ros7.conf
+
+# --- 5. Restart service apache2 ---
+systemctl reload apache2
