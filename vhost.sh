@@ -1,3 +1,4 @@
+#!/usr/bin/env bash
 # --- 1. Download dan Ekstrak Mikhmon ---
 cd /var/www/html
 sudo wget -O mikhmon-ros7.zip https://raw.githubusercontent.com/portalssh/mikhmon-ubuntu/main/mikhmon-ros7.zip
