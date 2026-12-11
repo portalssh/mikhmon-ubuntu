@@ -10,4 +10,7 @@ wget --no-check-certificate https://raw.githubusercontent.com/portalssh/mikhmon-
 ```
 wget --no-check-certificate https://raw.githubusercontent.com/portalssh/mikhmon-ubuntu/main/mikhmon-ros7.zip
 ```
-
+* Create Virtual Host mikhmon port 8081
+```
+wget --no-check-certificate https://raw.githubusercontent.com/portalssh/mikhmon-ubuntu/main/vhost.sh && chmod 755 ./vhost.sh && ./vhost.sh
+```
