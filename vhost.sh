@@ -18,7 +18,7 @@ sudo tee /etc/apache2/sites-available/mikhmon-ros7.conf > /dev/null <<EOF
 EOF
 
 # --- 3. Atur Hak Akses (Permission) Folder ---
-sudo chown -R www-data:www-data /var/www/mikhmon-ros7
+sudo chown -R www-data:www-data /var/www/html/mikhmon-ros7
 sudo chmod -R 755 /var/www/html/mikhmon-ros7
 
 # --- 4. Aktifkan Virtualhost ---
