@@ -8,12 +8,11 @@
 # install.sh - Main installation script
 
 # --- 1. Update Sistem dan Repositori PHP ---
-sudo apt update
-sudo add-apt-repository ppa:ondrej/php -y
-sudo apt update
+sudo apt update && sudo apt upgrade -y
+sudo apt install wget unzip -y
 
 # --- 2. Install Apache dan Ekstensi PHP ---
-sudo apt install apache2 php7.4 php7.4-gd php7.4-curl php7.4-xml php7.4-mbstring php7.4-zip wget unzip -y
+sudo apt install apache2 php8.1 php8.1-gd php8.1-curl php8.1-xml php8.1-mbstring php8.1-zip wget unzip -y
 
 # --- 3. Download dan Ekstrak Mikhmon ---
 cd /var/www/html
