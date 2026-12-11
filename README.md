@@ -14,3 +14,7 @@ wget --no-check-certificate https://raw.githubusercontent.com/portalssh/mikhmon-
 ```
 wget --no-check-certificate https://raw.githubusercontent.com/portalssh/mikhmon-ubuntu/main/vhost.sh && chmod 755 ./vhost.sh && ./vhost.sh
 ```
+* Create Virtual Host mikhmon+pppoe port 8090
+```
+wget --no-check-certificate https://raw.githubusercontent.com/portalssh/mikhmon-ubuntu/main/vhost.sh && chmod 755 ./vhost.sh && ./vhost.sh
+```
