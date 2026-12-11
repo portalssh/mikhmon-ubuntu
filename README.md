@@ -1,4 +1,4 @@
-* installasi Mikhmon Ubuntu/Armian
+* installasi Mikhmon Ubuntu 22.04
 ```
 wget --no-check-certificate https://raw.githubusercontent.com/portalssh/mikhmon-ubuntu/main/mikhmon.sh && chmod 755 ./mikhmon.sh && ./mikhmon.sh
 ```
