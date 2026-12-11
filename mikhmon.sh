@@ -39,8 +39,8 @@ sudo chmod -R 755 /var/www/html/mikhmon
 # --- 6. Disable config default apache2 ---
 sudo a2dissite 000-default
 
-# --- 7. Restart service apache2 ---
-systemctl reload apache2
-
-# --- . Aktifkan Virtualhost ---
+# --- 7. Aktifkan Virtualhost ---
 sudo a2ensite mikhmon.conf
+
+# --- 8. Restart service apache2 ---
+systemctl reload apache2
