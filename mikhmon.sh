@@ -15,7 +15,7 @@ sudo apt install wget unzip -y
 sudo apt install apache2 php8.1 php8.1-gd php8.1-curl php8.1-xml php8.1-mbstring php8.1-zip wget unzip -y
 
 # --- 3. Download dan Ekstrak Mikhmon ---
-cd /var/www/html
+cd /var/www/
 sudo wget -O mikhmon.zip https://codeload.github.com/laksa19/mikhmonv3/zip/master
 sudo unzip mikhmon.zip
 sudo mv mikhmonv3-master mikhmon
@@ -27,14 +27,14 @@ sudo tee /etc/apache2/sites-available/mikhmon.conf > /dev/null <<EOF
 
 <VirtualHost *:80>
   ServerAdmin webmaster@localhost
-  DocumentRoot /var/www/html/mikhmon
+  DocumentRoot /var/www/mikhmon
 </VirtualHost>
 
 EOF
 
 # --- 5. Atur Hak Akses (Permission) Folder ---
-sudo chown -R www-data:www-data /var/www/html/mikhmon
-sudo chmod -R 755 /var/www/html/mikhmon
+sudo chown -R www-data:www-data /var/www/mikhmon
+sudo chmod -R 755 /var/www/mikhmon
 
 # --- 6. Disable config default apache2 ---
 sudo a2dissite 000-default
