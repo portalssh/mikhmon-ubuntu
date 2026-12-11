@@ -42,3 +42,5 @@ sudo a2dissite 000-default
 # --- 7. Restart service apache2 ---
 systemctl reload apache2
 
+# --- . Aktifkan Virtualhost ---
+sudo a2ensite mikhmon.conf
